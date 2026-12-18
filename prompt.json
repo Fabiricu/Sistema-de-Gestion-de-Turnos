@@ -1,0 +1,10 @@
+{
+  "prompts": {
+    "2c5fced4-bbea-4b15-8af3-fdb5f6a153c1": {
+      "id": "2c5fced4-bbea-4b15-8af3-fdb5f6a153c1",
+      "name": "Historia Clinica",
+      "content": "Por favor, quiero que me implementes gestion de historias clinicas , con datos personales, paciente, especialista, medico, y enfermedades relacionadas",
+      "createdAt": 1775152168511
+    }
+  }
+}
